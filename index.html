@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imagine Decor Studio - декоративные краски и расчет расхода</title>
+    <meta
+      name="description"
+      content="Imagine Decor Studio: премиальные декоративные краски, подбор фактур, расчет расхода и запись на консультацию."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Imagine Decor Studio">
+        <span class="brand-mark">i</span>
+        <span>imagine decor studio</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#palette">Коллекции</a>
+        <a href="#calculator">Расчет</a>
+        <a href="#consultation">Консультация</a>
+      </nav>
+      <a class="header-action" href="#consultation">Записаться</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="paint-ribbon paint-ribbon-one" aria-hidden="true"></div>
+        <div class="paint-ribbon paint-ribbon-two" aria-hidden="true"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">декоративные краски • фактуры • подбор оттенков</p>
+          <h1>Imagine Decor Studio</h1>
+          <p class="hero-copy">
+            Подбираем декоративные покрытия для стен, считаем точный расход и
+            помогаем собрать интерьер с глубиной, светом и характером.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#calculator">Рассчитать расход</a>
+            <a class="button ghost" href="#palette">Смотреть фактуры</a>
+          </div>
+        </div>
+        <aside class="hero-panel reveal delay-1" aria-label="Быстрые показатели студии">
+          <div>
+            <strong>38</strong>
+            <span>готовых фактур</span>
+          </div>
+          <div>
+            <strong>12 мин</strong>
+            <span>на первичный расчет</span>
+          </div>
+          <div>
+            <strong>1:1</strong>
+            <span>подбор под ваш интерьер</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro">
+        <div class="section-heading reveal">
+          <p class="eyebrow">что мы продаем</p>
+          <h2>Краски, которые работают как материал дизайнера</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="icon">✦</span>
+            <h3>Фактуры под проект</h3>
+            <p>Венецианская штукатурка, микроцемент, шелк, минеральная матовость и глубокие акцентные стены.</p>
+          </article>
+          <article class="feature-card reveal delay-1">
+            <span class="icon">◐</span>
+            <h3>Цвет без угадывания</h3>
+            <p>Подбираем тон по свету, мебели и образцам, чтобы оттенок не спорил с интерьером после нанесения.</p>
+          </article>
+          <article class="feature-card reveal delay-2">
+            <span class="icon">⌁</span>
+            <h3>Расход до покупки</h3>
+            <p>Считаем литры и резерв по площади, слоям, впитываемости основания и выбранному типу покрытия.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section palette-section" id="palette">
+        <div class="section-heading reveal">
+          <p class="eyebrow">коллекции imagine</p>
+          <h2>Живые поверхности для стен, ниш и акцентов</h2>
+        </div>
+        <div class="palette-grid">
+          <article class="texture-card mineral reveal" data-yield="8">
+            <div class="texture"></div>
+            <div class="texture-info">
+              <h3>Mineral Silk</h3>
+              <p>мягкий шелковистый блеск</p>
+              <span>до 8 м²/л</span>
+            </div>
+          </article>
+          <article class="texture-card lime reveal delay-1" data-yield="6">
+            <div class="texture"></div>
+            <div class="texture-info">
+              <h3>Lime Stone</h3>
+              <p>глубокая минеральная фактура</p>
+              <span>до 6 м²/л</span>
+            </div>
+          </article>
+          <article class="texture-card velvet reveal delay-2" data-yield="10">
+            <div class="texture"></div>
+            <div class="texture-info">
+              <h3>Velvet Matte</h3>
+              <p>бархатная моющаяся матовость</p>
+              <span>до 10 м²/л</span>
+            </div>
+          </article>
+          <article class="texture-card micro reveal delay-3" data-yield="4">
+            <div class="texture"></div>
+            <div class="texture-info">
+              <h3>Micro Concrete</h3>
+              <p>спокойный архитектурный бетон</p>
+              <span>до 4 м²/л</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="calculator-wrap" id="calculator">
+        <div class="calc-copy reveal">
+          <p class="eyebrow">калькулятор расхода</p>
+          <h2>Посчитайте, сколько краски понадобится</h2>
+          <p>
+            Введите размеры стен, выберите покрытие и количество слоев. Результат
+            сразу покажет ориентировочный объем, запас и количество банок.
+          </p>
+          <div class="calc-note">
+            <strong>Совет студии:</strong>
+            для фактурных покрытий берите запас 10-15%, особенно если стены
+            новые или сильно впитывают грунт.
+          </div>
+        </div>
+
+        <form class="calculator reveal delay-1" id="paintCalculator">
+          <div class="field-row">
+            <label>
+              Длина стен, м
+              <input id="wallLength" type="number" min="1" step="0.1" value="18" />
+            </label>
+            <label>
+              Высота, м
+              <input id="wallHeight" type="number" min="1" step="0.1" value="2.8" />
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Окна и двери, м²
+              <input id="openings" type="number" min="0" step="0.1" value="4" />
+            </label>
+            <label>
+              Слоев
+              <input id="coats" type="number" min="1" max="4" step="1" value="2" />
+            </label>
+          </div>
+          <label>
+            Тип покрытия
+            <select id="paintType">
+              <option value="8">Mineral Silk - 8 м²/л</option>
+              <option value="6">Lime Stone - 6 м²/л</option>
+              <option value="10">Velvet Matte - 10 м²/л</option>
+              <option value="4">Micro Concrete - 4 м²/л</option>
+            </select>
+          </label>
+          <label>
+            Запас материала
+            <input id="reserve" type="range" min="0" max="25" value="12" />
+            <span class="range-value"><span id="reserveValue">12</span>%</span>
+          </label>
+          <div class="result-card" aria-live="polite">
+            <span>Площадь окрашивания</span>
+            <strong id="areaResult">46.4 м²</strong>
+            <span>Нужно с запасом</span>
+            <strong id="litersResult">13.0 л</strong>
+            <span>Ориентир по банкам 2.5 л</span>
+            <strong id="cansResult">6 банок</strong>
+          </div>
+        </form>
+      </section>
+
+      <section class="section process">
+        <div class="section-heading reveal">
+          <p class="eyebrow">как проходит покупка</p>
+          <h2>От идеи стены до готового материала</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span>01</span>
+            <h3>Бриф</h3>
+            <p>Собираем фото, размеры, стиль помещения и желаемое настроение.</p>
+          </div>
+          <div class="timeline-item reveal delay-1">
+            <span>02</span>
+            <h3>Палитра</h3>
+            <p>Предлагаем фактуры и цвета, которые дружат со светом и мебелью.</p>
+          </div>
+          <div class="timeline-item reveal delay-2">
+            <span>03</span>
+            <h3>Расчет</h3>
+            <p>Фиксируем расход, объем, запас и комплект материалов для нанесения.</p>
+          </div>
+          <div class="timeline-item reveal delay-3">
+            <span>04</span>
+            <h3>Заказ</h3>
+            <p>Готовим краску, рекомендации по основанию и сопровождение мастера.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="consultation" id="consultation">
+        <div class="consult-card reveal">
+          <div>
+            <p class="eyebrow">запись на консультацию</p>
+            <h2>Разберем ваш интерьер и посчитаем материал</h2>
+            <p>
+              Оставьте контакты, площадь и задачу. Менеджер Imagine Decor Studio
+              свяжется с вами, уточнит фактуру и подготовит предложение.
+            </p>
+          </div>
+          <form class="lead-form" id="leadForm">
+            <label>
+              Имя
+              <input name="name" required placeholder="Например, Анна" />
+            </label>
+            <label>
+              Телефон или мессенджер
+              <input name="phone" required placeholder="+7 777 000 00 00" />
+            </label>
+            <label>
+              Что нужно покрасить
+              <textarea name="message" rows="4" placeholder="Гостиная 32 м², нужна спокойная фактурная стена"></textarea>
+            </label>
+            <button class="button primary" type="submit">Отправить заявку</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Imagine Decor Studio</span>
+      <a href="#calculator">Расчет расхода</a>
+      <a href="#consultation">Консультация</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
